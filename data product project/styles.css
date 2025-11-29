@@ -1,0 +1,104 @@
+@font-face {
+    font-family: 'Thunder Black LC';
+    src: url('FONT-FAMILY/Thunder-BlackLC.otf') format('opentype');
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+}
+#container{
+  display:flex;
+  gap:50px;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  height:100vh;
+  flex-wrap:wrap;
+}
+
+.intensity-badge{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.intensity-circle{
+  position:relative;
+  width:510px;
+  height:510px;
+  border-radius:50%;
+  overflow:hidden;
+}
+
+.intensity-bg{
+  position:absolute;
+  inset:0;
+  margin:auto;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  pointer-events:none;
+}
+
+.intensity-bg-black{
+  z-index:1;
+}
+
+.intensity-black-svg{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:3;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.intensity-black-svg svg{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+
+.intensity-inner{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:space-between;
+  padding-top:20%;
+  padding-bottom:9%;
+  box-sizing:border-box;
+  z-index:4;
+}
+
+.intensity-text-box{
+  width:86%;
+  height:38.8%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;    
+}
+
+.intensity-text{
+  display:inline-block;
+  font-family:'Thunder Black LC', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size:90px;
+  line-height:79pt;
+  text-transform:uppercase;
+}
+
+.intensity-logo{
+  height:6%;
+  max-width:26.3%;
+  width:auto;
+}
+
+.intensity-type{
+  height:22.1%;
+  max-width:15%;
+  width:auto;
+}
